@@ -1,0 +1,17 @@
+{
+    "Python": [
+        {"name": "Python Basics", "level": "beginner", "duration": 5},
+        {"name": "Python OOP", "level": "intermediate", "duration": 8},
+        {"name": "Python Advanced", "level": "advanced", "duration": 10}
+    ],
+    "Data Science": [
+        {"name": "Statistics Basics", "level": "beginner", "duration": 6},
+        {"name": "Data Analysis with Pandas", "level": "intermediate", "duration": 7},
+        {"name": "Machine Learning", "level": "advanced", "duration": 12}
+    ],
+    "Web Development": [
+        {"name": "HTML & CSS", "level": "beginner", "duration": 4},
+        {"name": "JavaScript Basics", "level": "intermediate", "duration": 6},
+        {"name": "ReactJS", "level": "advanced", "duration": 10}
+    ]
+}
